@@ -74,5 +74,7 @@ jobs:
             NEXT_PUBLIC_WEBAPP_URL=${{ env.WEBAPP_URL }}
             NEXT_PUBLIC_API_V2_URL=${{ env.API_V2_URL }}
             CALCOM_TELEMETRY_DISABLED=1
+            NEXT_PUBLIC_WEBSITE_TERMS_URL=https://5050growth.com/legal/
+            NEXT_PUBLIC_WEBSITE_PRIVACY_POLICY_URL=https://5050growth.com/legal/
             DATABASE_URL=postgresql://build:build@localhost:5432/build
             DATABASE_DIRECT_URL=postgresql://build:build@localhost:5432/build
